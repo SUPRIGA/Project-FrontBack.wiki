@@ -50,7 +50,7 @@ Process of deciding whether an user is allowed to perform an activity within the
 
 ###FrontPage:
 
-
+![GitHub Logo]()
 
 
     
