@@ -50,7 +50,7 @@ Process of deciding whether an user is allowed to perform an activity within the
 
 ###FrontPage:
 
-![GitHub Logo]()
+![GitHub Logo](https://github.com/SUPRIGA/Project-FrontBack/blob/master/HomeShopFront/src/main/webapp/WEB-INF/resources/images/viv.jpg)
 
 
     
