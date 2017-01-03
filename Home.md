@@ -21,7 +21,7 @@ This Project is about E-commerce Applications(online shopping).
 
 #Backend Process:
 ###ModelClass:
-         Model Class is nothing but Persistent class(object) it will automatically creating object in the database.
+Model Class is nothing but Persistent class(object) it will automatically creating object in the database.
       
 #Data Access Object:
  
