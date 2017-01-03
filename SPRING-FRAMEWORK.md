@@ -13,7 +13,7 @@ The Model-view-controller design pattern helps in seperating the layers. They ar
 ##Spring MVC Framework:
 
 Architecture:
-
+![Spring](https://github.com/SUPRIGA/Project-FrontBack/blob/master/HomeShopFront/src/main/webapp/WEB-INF/resources/images/spring.gif)
 
 The MVC pattern results in separating the different aspects of the application (input logic, business logic, and UI logic)
 The Model encapsulates the application data and in general they will consist of POJO.
