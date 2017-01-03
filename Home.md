@@ -76,7 +76,7 @@ Process of checking the user, who they claim to be.
 ###Authorization: 
 Process of deciding whether an user is allowed to perform an activity within the application.
 
-###FrontPage:
+###FrontPage(Images):
 
 ![GitHub Logo](https://github.com/SUPRIGA/Project-FrontBack/blob/master/HomeShopFront/src/main/webapp/WEB-INF/resources/images/viv.jpg)
 
