@@ -1,6 +1,9 @@
 ##BackEnd Process:
 
 ###Model Class:
+
+**Model Class** is nothing but **Persistent class(object)** it will automatically creating object in the database.
+
 * User
 * UserRole
 * Product
