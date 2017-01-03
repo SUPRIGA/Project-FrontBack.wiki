@@ -7,7 +7,7 @@
 Using Hibernate it will automatically create the objects in the database
 
 ##H2 DataBase:
-**H2 is a relational database management system **written in Java. It can be embedded in Java applications or run in the client-server mode.
+**H2 is a relational database management system** written in Java. It can be embedded in Java applications or run in the client-server mode.
 
 The main features of H2 are:
 * Very fast, open source, JDBC API
