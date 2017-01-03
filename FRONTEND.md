@@ -34,6 +34,3 @@ These **Technologies** are  used to create pages and then to program the behavio
 * AngularJS offers client-side form validation.
 * AngularJS monitors the state of the form and input fields (input, textarea, select), and lets you notify the user about the current state.
 * AngularJS also holds information about whether they have been touched, or modified, or not.
-###FrontPage(Carousel Images):
-![GitHub Logo](https://github.com/SUPRIGA/Project-FrontBack/blob/master/HomeShopFront/src/main/webapp/WEB-INF/resources/images/viv.jpg)
-![GitHub Logo](https://github.com/SUPRIGA/Project-FrontBack/blob/master/HomeShopFront/src/main/webapp/WEB-INF/resources/images/6.jpg)
