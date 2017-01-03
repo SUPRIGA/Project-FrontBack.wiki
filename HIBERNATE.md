@@ -4,7 +4,9 @@
 
 * Hibernate framework simplifies the development of java application to interact with the database. Hibernate is an open source, 
 * ORM (Object Relational Mapping):is a programming technique for converting data between relational databases and object oriented programming languages.
-Using Hibernate it will automatically create the objects in the database
+Using Hibernate it will automatically create the objects in the database.
+
+![Hibernate ](https://github.com/SUPRIGA/Project-FrontBack/blob/master/HomeShopFront/src/main/webapp/WEB-INF/resources/images/hib.jpg)
 
 ##H2 DataBase:
 **H2 is a relational database management system** written in Java. It can be embedded in Java applications or run in the client-server mode.
