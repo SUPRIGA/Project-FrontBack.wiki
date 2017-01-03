@@ -1,4 +1,4 @@
-##Home Shop - Backend##
+##Home Shop
 
 ##Description:
 This Project is about E-commerce Applications(online shopping).
@@ -14,8 +14,6 @@ This Project is about E-commerce Applications(online shopping).
 
 ###DataBase:
 * H2  
-
-###BackEnd Project:
 
 ###Admin:
 Admin has an authority to (Add products,category,supplier)in View(edit and delete process)
