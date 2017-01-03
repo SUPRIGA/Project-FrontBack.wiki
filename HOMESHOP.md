@@ -25,6 +25,7 @@ Admin has an authority to (Add products,category,supplier)in View(edit and delet
 * Cart Management
 ###Admin View:
 
+
 ###Customer(User):
 * Register for an account
 * Login
@@ -38,6 +39,7 @@ Admin has an authority to (Add products,category,supplier)in View(edit and delet
 * Card Payment
 * Product Shipped
 
-
+###User View:
+![screenshot](https://github.com/SUPRIGA/Project-FrontBack/blob/master/HomeShopFront/src/main/webapp/WEB-INF/resources/images/Screenshot%20(1).png)
 
     
