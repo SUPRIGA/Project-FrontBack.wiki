@@ -1,7 +1,6 @@
 ##Home Shop - Backend##
 
-##Description
-
+##Description:
 This Project is about E-commerce Applications(online shopping).
 
 ##Technologies:
@@ -14,7 +13,6 @@ This Project is about E-commerce Applications(online shopping).
 *  Hibernate      
 
 ###DataBase:
-
 * H2  
 
 ###BackEnd Project:
@@ -25,6 +23,7 @@ Admin has an authority to (Add products,category,supplier)in View(edit and delet
 * Supplier Management
 * Product Management
 * Cart Management
+###Admin View:
 
 ###Customer(User):
 * Register for an account
