@@ -61,8 +61,12 @@ Admin has an authority to (Add products,category,supplier)in View(edit and delet
 * ORM (Object Relational Mapping):is a programming technique for converting data between relational databases and object oriented programming languages
 
 #HomeShop - FrontEnd:
-  
-Bootstrap(create responsive designs ),Cascading Style Sheet(CSS saves a lot of work. It can control the layout of multiple web pages all at once ,Javascript(is the programming language of HTML and the Web).These Technologies are  used to create pages and then to program the behavior of web pages.
+
+These **Technologies** are  used to create pages and then to program the behavior of web pages.
+
+* Bootstrap(create responsive designs )
+* Cascading Style Sheet(CSS saves a lot of work. It can control the layout of multiple web pages all at once 
+* Javascript(is the programming language of HTML and the Web).
 
 ##SpringSecurity:
 SpringSecurity framework that provides authentication and authorization support in order to Secure Spring-based applications.
