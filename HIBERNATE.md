@@ -6,6 +6,7 @@
 * ORM (Object Relational Mapping):is a programming technique for converting data between relational databases and object oriented programming languages.
 Using Hibernate it will automatically create the objects in the database.
 
+##Hibernate Architecture:
 ![Hibernate ](https://github.com/SUPRIGA/Project-FrontBack/blob/master/HomeShopFront/src/main/webapp/WEB-INF/resources/images/hib.jpg)
 
 ##H2 DataBase:
