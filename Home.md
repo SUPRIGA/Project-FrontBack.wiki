@@ -64,9 +64,9 @@ Admin has an authority to (Add products,category,supplier)in View(edit and delet
 
 These **Technologies** are  used to create pages and then to program the behavior of web pages.
 
-* Bootstrap(create responsive designs )
-* Cascading Style Sheet(CSS saves a lot of work. It can control the layout of multiple web pages all at once 
-* Javascript(is the programming language of HTML and the Web).
+* **Bootstrap**(create responsive designs )
+* **Cascading Style Sheet**(CSS saves a lot of work. It can control the layout of multiple web pages all at once 
+* **Javascript**(is the programming language of HTML and the Web).
 
 ##SpringSecurity:
 SpringSecurity framework that provides authentication and authorization support in order to Secure Spring-based applications.
