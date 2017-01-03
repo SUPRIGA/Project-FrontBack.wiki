@@ -24,7 +24,7 @@ Admin has an authority to (Add products,category,supplier)in View(edit and delet
 * Product Management
 * Cart Management
 ###Admin View:
-
+![screen](https://github.com/SUPRIGA/Project-FrontBack/blob/master/HomeShopFront/src/main/webapp/WEB-INF/resources/images/Screenshot%20(20).png)
 
 ###Customer(User):
 * Register for an account
