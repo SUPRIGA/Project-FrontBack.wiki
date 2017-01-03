@@ -15,6 +15,9 @@
 * Card Payment 
 
 ##Data Access Object:
+###Model Object: 
+* This object is simple POJO containing get/set methods to store data retrieved using DAO class.
+
 ###DAO Interface:
 * This interface defines the standard operations to be performed on a model object(s).
 * In dao, get values from pojo classes(create ,edit ,delete opreations ara performed). 
