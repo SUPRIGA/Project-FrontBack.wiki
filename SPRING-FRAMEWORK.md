@@ -1,0 +1,22 @@
+##Spring Framework:
+
+* Spring Security
+* Spring Webflow
+* Spring MVC
+
+##Spring MVC:
+The Model-view-controller design pattern helps in seperating the layers. They are,
+* Business layer
+* Presentation layer
+* Navigation layer
+
+##Spring MVC Framework:
+
+Architecture:
+
+
+The MVC pattern results in separating the different aspects of the application (input logic, business logic, and UI logic)
+The Model encapsulates the application data and in general they will consist of POJO.
+The View is responsible for rendering the model data and in general it generates HTML output that the client's browser can interpret.
+The Controller is responsible for processing user requests and building appropriate model and passes it to the view for rendering.
+
