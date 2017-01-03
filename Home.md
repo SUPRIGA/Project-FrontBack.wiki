@@ -20,9 +20,33 @@ This Project is about E-commerce Applications(online shopping).
 ###BackEnd Project:
 
 #Backend Process:
-###ModelClass:
+##ModelClass:
 Model Class is nothing but Persistent class(object) it will automatically creating object in the database.
-      
+     
+##MODULES: 
+
+###Admin:
+
+Admin has an authority to (Add products,category,supplier)in View(edit and delete process)
+* Category Management
+* Supplier Management
+* Product Management
+* Cart Management
+
+###Customer(User):
+* Register for an account
+* Login
+* Search Products
+* Select Products
+* view Product Details
+* Add to cart
+* Cart
+* Buy Now
+* Shipping Address
+* Card Payment
+* Product Shipped
+
+
 #Data Access Object:
  
 ###DAO Interface:
